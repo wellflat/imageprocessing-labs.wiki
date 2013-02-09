@@ -9,7 +9,7 @@
 使い方
 ------
 ### インライン ###
-インラインのコードは、**バッククォート** (`` ` ``) で囲みます。
+インラインのコードは、**バッククォート** (`` inline code ``) で囲みます。
  
 ### ブロックレベル ###
     function f () {
@@ -17,6 +17,29 @@
                       もしくはタブを挿入します */
     }
  
+### シンタックスハイライト ###
+```js
+var x1 = [], y1 = [], x2 = [], y2 = [], x3 = [], y3 = [], N = 32;
+for(var i=0; i<N; i++){
+  x1[i] = x2[i] = 6*Math.cos(6*Math.PI*i/N) + 4*Math.sin(18*Math.PI*i/N);
+  y1[i] = y2[i] = 0.0;
+}
+FFT.init(N);  // 初期化(三角関数テーブル、ビット逆順テーブルの生成)
+FFT.fft1d(x2, y2);  // 一次元FFT
+for(var j=0; j<N; j++) {
+  x3[j] = x2[j];
+  y3[j] = y2[j];
+}
+FFT.ifft1d(x3, y3);  // 一次元逆FFT
+var out = "";
+for(var i=0; i<N; i++){
+  out += i + ": (" + x1[i] + ", " +y1[i]+ ") (" +
+         x2[i] + ", " + y2[i] + ") (" + x3[i] + ", " + y3[i] + ")\n";
+}
+console.log("N: (元データ) (FFT) (逆FFT)");
+console.log(out);
+```
+
 パラメータの解説
 ----------------
 リストの間に空行を挟むと、それぞれのリストに `<p>` タグが挿入され、行間が
@@ -50,9 +73,9 @@
 ライセンス
 ----------
 Copyright &copy; 2011 xxxxxx
-Licensed under the [Apache License, Version 2.0][Apache]
-Distributed under the [MIT License][mit].
-Dual licensed under the [MIT license][MIT] and [GPL license][GPL].
+Licensed under the [Apache License, Version 2.0][Apache].  
+Distributed under the [MIT License][mit].  
+Dual licensed under the [MIT license][MIT] and [GPL license][GPL].  
  
 [Apache]: http://www.apache.org/licenses/LICENSE-2.0
 [MIT]: http://www.opensource.org/licenses/mit-license.php
