@@ -1,1 +1,1 @@
-Welcome to the javascript-labs wiki!
+Welcome to the imageprocessing-labs wiki!
