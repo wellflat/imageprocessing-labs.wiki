@@ -1,2 +1,5 @@
+![da](https://raw.github.com/wiki/wellflat/imageprocessing-labs/images/da_demo.png)
+![pixel_clustering](https://raw.github.com/wiki/wellflat/imageprocessing-labs/images/pixel_clustering.jpg)
+![decision_tree](https://raw.github.com/wiki/wellflat/imageprocessing-labs/images/decision_tree.png)
 ![lsd](https://raw.github.com/wiki/wellflat/imageprocessing-labs/images/lsd_apply.jpg)
 ![lsd_demo](https://raw.github.com/wiki/wellflat/imageprocessing-labs/images/lsd_demo.jpg)
